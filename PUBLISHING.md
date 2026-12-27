@@ -36,7 +36,7 @@ Make sure `manifest.json` `authorUrl` points at your GitHub profile or the repo.
 ```json
 {
   "name": "No Man's Sky — Atlas",
-  "author": "Tony",
+  "author": "elegra1965",
   "repo": "<your-github-username>/obsidian-nms-atlas",
   "screenshot": "screenshot.png",
   "modes": ["dark", "light"]

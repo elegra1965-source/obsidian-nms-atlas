@@ -4,7 +4,7 @@ Permission to use the "nms.ttf" / NMS Alphabet font in this theme, obtained
 via Steam chat with the font's creator.
 
 **Font creator:** seontonppa
-**Requested by:** elegra1965 (Tony)
+**Requested by:** elegra1965
 **Date:** conversation on Steam, saved 2026-09-04
 
 ---
